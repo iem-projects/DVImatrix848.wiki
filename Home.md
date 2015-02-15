@@ -1,5 +1,7 @@
 #DVImatrix848
 
+![DVImatrix848](https://raw.githubusercontent.com/iem-projects/DVImatrix848/master/media/DVImatrix848.svg)
+
 Remote Control for an 8x8 DVI routing matrix
 
 ##Introduction

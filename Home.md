@@ -34,7 +34,7 @@ which will make the labels modifiable.
 Once you have edited all labels to your satisfaction, press <kbd>Ctrl</kbd>+<kbd>E</kbd> again.
 The new labels will be saved when you quit the application via <kbd>Ctrl</kbd>+<kbd>Q</kbd>.
 
-The number of inputs and outputs can be changed by editing the configuration file, and appending (or deleting) new labels in the input (resp. output) section.
+The number of inputs and outputs can be changed by editing the [configuration file](#configuration-file), and appending (or deleting) new labels in the input (resp. output) section.
 
 ### Getting the status from the device
 The application will query the current routing state from the device either when the user clicks on the <kbd>Get State</kbd> button in the upper-left corner or when the application connects to a new serial port (either on application startup or when the user selects a new serial port via the menu).

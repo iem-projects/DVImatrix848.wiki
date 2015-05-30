@@ -54,7 +54,7 @@ it is very easy to lock yourself out (by simply un-routing your terminal).
 To prevent such situations, you can store an `emergency routing matrix`
 via `File->Store`.
 This special routing can be activated using the short-cut
-<kbd>Ctrl</kbd>-<kbd>Shift</kbd>-<kbd>E</kbd>
+<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>
 or `File->Restore`.
 
 If you need a *global* shortcut, try [AutoHotKey](http://ahkscript.org/) to map

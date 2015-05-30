@@ -36,9 +36,6 @@ The new labels will be saved when you quit the application via <kbd>Ctrl</kbd>+<
 
 The number of inputs and outputs can be changed by editing the configuration file, and appending (or deleting) new labels in the input (resp. output) section.
 
-On W32 you can find the configuration file in `%AppData%\DVImatrix848\setup.json` (the actual value of `%APPDATA%` depends on your setup, but is typically something like `C:\Users\fudel\AppData\roamin`).
-On unix-like systems (like Linux), the configuration is stored in `~/.config/DVImatrix848/setup.json` (with `~` being your home directory)
-
 ### Getting the status from the device
 The application will query the current routing state from the device either when the user clicks on the <kbd>Get State</kbd> button in the upper-left corner or when the application connects to a new serial port (either on application startup or when the user selects a new serial port via the menu).
 
@@ -48,3 +45,33 @@ Possible configurations are:
 - `automatic` (fetch the routing state on startup and when a new serial port is selected)
 - `interactive` (fetch the routing state when the user requests it via the <kbd>Get State</kbd> button)
 - `always` (both *automatic* and *interactive* fetching of the routing state)
+
+### Emergency Routing
+
+If the terminal you are running `DVImatrix848` on is controlled via a DVImatrix,
+it is very easy to lock yourself out (by simply un-routing your terminal).
+
+To prevent such situations, you can store an `emergency routing matrix`
+via `File->Store`.
+This special routing can be activated using the short-cut
+<key>Ctrl</key>-<key>Shift</key>-<key>E</key>
+or `File->Restore`.
+
+If you need a *global* shortcut, try [AutoHotKey](http://ahkscript.org/) to map
+your favourite keyboard shortcut to DVImatrix848's emergency restore shortcut.
+
+This might be especially useful if you panicked and `DVImatrix848` lost focus.
+It will onlybe useful if you still have keyboard access.
+
+If you don't want to prevent the emergency matrix from being accidentally overwritten
+with something less usable, you can set the `emergencystore` configuration value in the `generic` section to `false`.
+
+# Configuration File
+
+On W32 you can find the configuration file in `%AppData%\DVImatrix848\setup.json` (the actual value of `%AppData%` depends on your setup, but is typically something like `C:\Users\fudel\AppData\roaming`).
+On unix-like systems (like Linux), the configuration is stored in `~/.config/DVImatrix848/setup.json` (with `~` being your home directory)
+
+Most features of `DVImatrix848` are configured directly from the application itself,
+so you might never need to access this file.
+
+However, some expert settings, can only be changed by editing the configuration file directly.

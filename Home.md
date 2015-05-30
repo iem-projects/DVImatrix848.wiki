@@ -53,9 +53,8 @@ it is very easy to lock yourself out (by simply un-routing your terminal).
 
 To prevent such situations, you can store an `emergency routing matrix`
 via `File->Store`.
-This special routing can be activated using the short-cut
-<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd>
-or `File->Restore`.
+This special routing can be activated using the `File->Restore` menu, or via 
+<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd>.
 
 If you need a *global* shortcut, try [AutoHotKey](http://ahkscript.org/) to map
 your favourite keyboard shortcut to DVImatrix848's emergency restore shortcut.

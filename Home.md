@@ -39,7 +39,7 @@ The number of inputs and outputs can be changed by editing the configuration fil
 ### Getting the status from the device
 The application will query the current routing state from the device either when the user clicks on the <kbd>Get State</kbd> button in the upper-left corner or when the application connects to a new serial port (either on application startup or when the user selects a new serial port via the menu).
 
-This can be configured via the `fetchstate` value in the configuration file (in the `generic` section).
+This can be configured via the `fetchstate` value in the [configuration file](#configuration-file) (in the `generic` section).
 Possible configurations are:
 - `never` (do not fetch the routing state from the device)
 - `automatic` (fetch the routing state on startup and when a new serial port is selected)
@@ -64,7 +64,7 @@ This might be especially useful if you panicked and `DVImatrix848` lost focus.
 It will onlybe useful if you still have keyboard access.
 
 If you don't want to prevent the emergency matrix from being accidentally overwritten
-with something less usable, you can set the `emergencystore` value in the configuration file (in the `generic` section) to `false`.
+with something less usable, you can set the `emergencystore` value in the [configuration file](#configuration-file) (in the `generic` section) to `false`.
 
 # Configuration File
 

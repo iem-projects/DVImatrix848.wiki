@@ -56,14 +56,35 @@ via `File->Store`.
 This special routing can be activated using the `File->Restore` menu, or via 
 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd>.
 
-If you need a *global* shortcut, try [AutoHotKey](http://ahkscript.org/) to map
-your favourite keyboard shortcut to DVImatrix848's emergency restore shortcut.
-
-This might be especially useful if you panicked and `DVImatrix848` lost focus.
-It will onlybe useful if you still have keyboard access.
-
 If you don't want to prevent the emergency matrix from being accidentally overwritten
 with something less usable, you can set the `emergencystore` value in the [configuration file](#configuration-file) (in the `generic` section) to `false`.
+
+#### Global Hotkey
+
+If you accidentally switched away the monitor used to interact with `DVImatrix848`,
+you might not be able to run the keyboard shortcut in the correct window.
+
+If you still have keyboard access to the machine, you can use the *global* hotkey (if enabled, see below),
+by double-pressing <kbd>ScrollLock</kbd>-<kbd>ScrollLock</kbd>.
+
+This will restore the emergency matrix if `DVImatrix848` is running.
+If `DVImatrix848` is not running, it will be started.
+
+To enable a *global* hotkey (that works from any application), add the `DVImatrix848key.exe` to the *autostart* applications:
+
+- start the Windows explorer
+- find the hotkey application
+ - navigate to the `DVImatrix848` folder (e.g. `C:\Programs\DVImatrix848`)
+ - select `DVImatrix848key.exe`
+ - press <kbd>Ctrl</kbd>-<kbd>C</kbd> to copy it
+- put it int the `Autostart` folder:
+ - navigate to `%AppData%`
+  - in the address bar, simply enter `%AddData%` and hit <kbd>Enter</kbd>
+  - **OR** go to `C:\Users\USERNAME\AppData\Roaming` (replace *USERNAME* with your username); this works for a standard installation on *Win7*; check the help/internet if you are running a different system.
+ - from there, navgiate to `Microsoft\Windows\Startmenu\Programs\Autostart`
+ - *right-click* and select `Paste Shortcut`
+- if you want, you can rename the created shortcut to something like *DVImatrix848 hotkey*
+
 
 # Configuration File
 

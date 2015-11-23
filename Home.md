@@ -88,8 +88,8 @@ To enable a *global* hotkey (that works from any application), add the `DVImatri
 
 # Configuration File
 
-On W32 you can find the configuration file in `%AppData%\DVImatrix848\setup.json` (the actual value of `%AppData%` depends on your setup, but is typically something like `C:\Users\fudel\AppData\roaming`).
-On unix-like systems (like Linux), the configuration is stored in `~/.config/DVImatrix848/setup.json` (with `~` being your home directory)
+On W32 you can find the configuration file in `%AppData%\iem.at\DVImatrix848\setup.json` (the actual value of `%AppData%` depends on your setup, but is typically something like `C:\Users\fudel\AppData\roaming`).
+On unix-like systems (like Linux), the configuration is stored in `~/.config/iem.at/DVImatrix848/setup.json` (with `~` being your home directory)
 
 Most features of `DVImatrix848` are configured directly from the application itself,
 so you might never need to access this file.
